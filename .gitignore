@@ -1,0 +1,6 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+local.settings.json
+.python_packages/
+__pycache__/
